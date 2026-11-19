@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Produtos | BunnyPixel</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="cabecalho">
+    <a class="logo" href="index.php">Bunny<span>Pixel</span></a>
+    <nav>
+      <ul class="menu">
+        <li><a href="index.html">Início</a></li>
+        <li><a href="produtos.html" class="ativo">Produtos</a></li>
+        <li><a href="categorias.html">Categorias</a></li>
+        <li><a href="clientes.html">Clientes</a></li>
+        <li><a href="carrinho.html">Carrinho</a></li>
+        <li><a href="pedidos.html">Pedidos</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="conteudo">
+    <h1>Produtos</h1>
+
+    <div class="filtros">
+      <label for="filtro-categoria">Categoria:</label>
+      <select id="filtro-categoria">
+        <option value="">Todas</option>
+      </select>
+    </div>
+
+    <section id="lista-produtos" class="grelha"></section>
+  </main>
+
+  <footer class="rodape">© 2026 BunnyPixel · Projeto escolar</footer>
+
+  <script src="js/produtos.js"></script>
+</body>
+</html>
