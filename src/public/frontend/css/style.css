@@ -226,3 +226,8 @@ body {
     height: 150px;
   }
 }
+
+/* Página de categoria */
+.voltar { display: inline-block; margin-bottom: 12px; color: var(--rosa-escuro); text-decoration: none; }
+.voltar:hover { text-decoration: underline; }
+.subtitulo { color: var(--cinza); margin-bottom: 20px; }
